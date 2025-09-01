@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFE4C30-8F1B-4A40-B52A-A6C5BB970141}|SistemaVenta.Utility\\SistemaVenta.Utility.csproj|c:\\users\\desktop\\documents\\proyectos_angular_14\\backend\\apisistemaventa\\sistemaventa.utility\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFE4C30-8F1B-4A40-B52A-A6C5BB970141}|SistemaVenta.Utility\\SistemaVenta.Utility.csproj|solutionrelative:sistemaventa.utility\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFE4C30-8F1B-4A40-B52A-A6C5BB970141}|SistemaVenta.Utility\\SistemaVenta.Utility.csproj|c:\\users\\desktop\\documents\\proyectos_angular_14\\backend\\apisistemaventa\\sistemaventa.utility\\sistemaventa.utility.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0EFE4C30-8F1B-4A40-B52A-A6C5BB970141}|SistemaVenta.Utility\\SistemaVenta.Utility.csproj|solutionrelative:sistemaventa.utility\\sistemaventa.utility.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0292BD97-2B51-44DB-90D9-27A80332543D}|SistemaVenta.BLL\\SistemaVenta.BLL.csproj|c:\\users\\desktop\\documents\\proyectos_angular_14\\backend\\apisistemaventa\\sistemaventa.bll\\servicios\\ventaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0292BD97-2B51-44DB-90D9-27A80332543D}|SistemaVenta.BLL\\SistemaVenta.BLL.csproj|solutionrelative:sistemaventa.bll\\servicios\\ventaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F6FA354-0B19-4F4E-B218-F4D8DDB71F75}|SistemaVenta.API\\SistemaVenta.API.csproj|c:\\users\\desktop\\documents\\proyectos_angular_14\\backend\\apisistemaventa\\sistemaventa.api\\controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F6FA354-0B19-4F4E-B218-F4D8DDB71F75}|SistemaVenta.API\\SistemaVenta.API.csproj|solutionrelative:sistemaventa.api\\controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434FBB15-1958-401A-B9B1-6C0B48762CC6}|SistemaVenta.Model\\SistemaVenta.Model.csproj|c:\\users\\desktop\\documents\\proyectos_angular_14\\backend\\apisistemaventa\\sistemaventa.model\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434FBB15-1958-401A-B9B1-6C0B48762CC6}|SistemaVenta.Model\\SistemaVenta.Model.csproj|solutionrelative:sistemaventa.model\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC9B9C5-495C-4939-A9A6-4768E082D255}|SistemaVenta.DTO\\SistemaVenta.DTO.csproj|c:\\users\\desktop\\documents\\proyectos_angular_14\\backend\\apisistemaventa\\sistemaventa.dto\\ventadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC9B9C5-495C-4939-A9A6-4768E082D255}|SistemaVenta.DTO\\SistemaVenta.DTO.csproj|solutionrelative:sistemaventa.dto\\ventadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD13891B-52B6-448F-9E80-C0375098FD51}|SistemaVenta.IOC\\SistemaVenta.IOC.csproj|c:\\users\\desktop\\documents\\proyectos_angular_14\\backend\\apisistemaventa\\sistemaventa.ioc\\dependencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD13891B-52B6-448F-9E80-C0375098FD51}|SistemaVenta.IOC\\SistemaVenta.IOC.csproj|solutionrelative:sistemaventa.ioc\\dependencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCC9B9C5-495C-4939-A9A6-4768E082D255}|SistemaVenta.DTO\\SistemaVenta.DTO.csproj|c:\\users\\desktop\\documents\\proyectos_angular_14\\backend\\apisistemaventa\\sistemaventa.dto\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCC9B9C5-495C-4939-A9A6-4768E082D255}|SistemaVenta.DTO\\SistemaVenta.DTO.csproj|solutionrelative:sistemaventa.dto\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434FBB15-1958-401A-B9B1-6C0B48762CC6}|SistemaVenta.Model\\SistemaVenta.Model.csproj|c:\\users\\desktop\\documents\\proyectos_angular_14\\backend\\apisistemaventa\\sistemaventa.model\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434FBB15-1958-401A-B9B1-6C0B48762CC6}|SistemaVenta.Model\\SistemaVenta.Model.csproj|solutionrelative:sistemaventa.model\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AutoMapperProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.Utility\\AutoMapperProfile.cs",
+              "RelativeDocumentMoniker": "SistemaVenta.Utility\\AutoMapperProfile.cs",
+              "ToolTip": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.Utility\\AutoMapperProfile.cs",
+              "RelativeToolTip": "SistemaVenta.Utility\\AutoMapperProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T05:04:42.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SistemaVenta.Utility.csproj",
+              "DocumentMoniker": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.Utility\\SistemaVenta.Utility.csproj",
+              "RelativeDocumentMoniker": "SistemaVenta.Utility\\SistemaVenta.Utility.csproj",
+              "ToolTip": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.Utility\\SistemaVenta.Utility.csproj",
+              "RelativeToolTip": "SistemaVenta.Utility\\SistemaVenta.Utility.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-29T05:04:40.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dependencia.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.IOC\\Dependencia.cs",
+              "RelativeDocumentMoniker": "SistemaVenta.IOC\\Dependencia.cs",
+              "ToolTip": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.IOC\\Dependencia.cs",
+              "RelativeToolTip": "SistemaVenta.IOC\\Dependencia.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T05:02:11.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VentaController.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.API\\Controllers\\VentaController.cs",
+              "RelativeDocumentMoniker": "SistemaVenta.API\\Controllers\\VentaController.cs",
+              "ToolTip": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.API\\Controllers\\VentaController.cs",
+              "RelativeToolTip": "SistemaVenta.API\\Controllers\\VentaController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA5wDEAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T02:32:59.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VentaService.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.BLL\\Servicios\\VentaService.cs",
+              "RelativeDocumentMoniker": "SistemaVenta.BLL\\Servicios\\VentaService.cs",
+              "ToolTip": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.BLL\\Servicios\\VentaService.cs",
+              "RelativeToolTip": "SistemaVenta.BLL\\Servicios\\VentaService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowC4AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T02:31:55.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VentaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.DTO\\VentaDTO.cs",
+              "RelativeDocumentMoniker": "SistemaVenta.DTO\\VentaDTO.cs",
+              "ToolTip": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.DTO\\VentaDTO.cs",
+              "RelativeToolTip": "SistemaVenta.DTO\\VentaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T02:31:39.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.Model\\Venta.cs",
+              "RelativeDocumentMoniker": "SistemaVenta.Model\\Venta.cs",
+              "ToolTip": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.Model\\Venta.cs",
+              "RelativeToolTip": "SistemaVenta.Model\\Venta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T23:26:43.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.Model\\Producto.cs",
+              "RelativeDocumentMoniker": "SistemaVenta.Model\\Producto.cs",
+              "ToolTip": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.Model\\Producto.cs",
+              "RelativeToolTip": "SistemaVenta.Model\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T23:14:27.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.DTO\\ProductoDTO.cs",
+              "RelativeDocumentMoniker": "SistemaVenta.DTO\\ProductoDTO.cs",
+              "ToolTip": "C:\\Users\\Desktop\\Documents\\Proyectos_ANGULAR_14\\Backend\\APISistemaVenta\\SistemaVenta.DTO\\ProductoDTO.cs",
+              "RelativeToolTip": "SistemaVenta.DTO\\ProductoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T23:14:11.552Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
